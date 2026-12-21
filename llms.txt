@@ -1,0 +1,13 @@
+# MD Siam Hosen
+
+> Personal portfolio of MD Siam Hosen, B.Sc. Textile Engineering (Apparel Engineering) student at Barisal Textile Engineering College (BTEC), Barishal, Bangladesh. Aspiring apparel merchandiser interested in garment production, textile sustainability, and research.
+
+## Portfolio
+- [Homepage](https://mdsiamhosenbtec.github.io/): Introduction, about, educational journey, leadership, projects and recognition, gallery, and contact.
+- [CV (PDF)](https://mdsiamhosenbtec.github.io/assets/MD_Siam_Hosen_CV.pdf): Downloadable two-page CV.
+- [Research article (PDF)](https://mdsiamhosenbtec.github.io/assets/From_Golden_Fiber_to_Green_Future_MD_Siam_Hosen.pdf): From Golden Fiber to Green Future, a literature-based conceptual framework for jute-based nanotechnology in textile wastewater treatment.
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/mdsiamhosenbtec)
+- [Facebook](https://www.facebook.com/si2am)
+- [GitHub](https://github.com/mdsiamhosenbtec)
