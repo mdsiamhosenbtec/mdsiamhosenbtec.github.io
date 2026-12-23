@@ -1,13 +1,32 @@
 # MD Siam Hosen
 
-> Personal portfolio of MD Siam Hosen, B.Sc. Textile Engineering (Apparel Engineering) student at Barisal Textile Engineering College (BTEC), Barishal, Bangladesh. Aspiring apparel merchandiser interested in garment production, textile sustainability, and research.
+> Textile Engineering (Apparel Engineering) student at Barisal Textile Engineering College (BTEC), Barishal, Bangladesh; aspiring apparel merchandiser.
 
-## Portfolio
-- [Homepage](https://mdsiamhosenbtec.github.io/): Introduction, about, educational journey, leadership, projects and recognition, gallery, and contact.
-- [CV (PDF)](https://mdsiamhosenbtec.github.io/assets/MD_Siam_Hosen_CV.pdf): Downloadable two-page CV.
-- [Research article (PDF)](https://mdsiamhosenbtec.github.io/assets/From_Golden_Fiber_to_Green_Future_MD_Siam_Hosen.pdf): From Golden Fiber to Green Future, a literature-based conceptual framework for jute-based nanotechnology in textile wastewater treatment.
+## Key Links
+- [Homepage](https://mdsiamhosenbtec.github.io/)
+- [CV (PDF)](https://mdsiamhosenbtec.github.io/assets/MD_Siam_Hosen_CV.pdf)
+- [Conceptual Research Article (PDF)](https://mdsiamhosenbtec.github.io/assets/From_Golden_Fiber_to_Green_Future_MD_Siam_Hosen.pdf)
 
-## Profiles
+## Education & Certifications
+- Barisal Textile Engineering College (BTEC): B.Sc. Textile Engineering, Apparel Engineering, 2024-2028, currently Level 3, Term 1.
+- Government Barishal College: HSC, Science, 2020-2022.
+- Sreepur Mahisha Wahediya Secondary School: SSC, Science, 2018-2020.
+- Microsoft Office (Word, Excel & PowerPoint), PSTU EDGE Project / ICT Division, Feb 2025, 60 hours.
+- IT Skill Workshop 2026 (Generative AI & Canva), BTEC Career Club, Sep 2026.
+- LinkedIn for Students, BTEC Career Club x LinkedIn Community Bangladesh, Sep 2026.
+
+## Leadership, Projects & Content
+- BTEC Career Club: Senior Executive, Administration Wing.
+- Proyas (BTEC): Joint Secretary, Relief & Disaster Management.
+- BTEC Debating Club: Assistant Finance Secretary.
+- Ucchash Sangskritik Poribar: Joint Secretary, Theatre & Drama.
+- Sreepur Kalyan Trust: Office Secretary.
+- Volunteer for Bangladesh: Member.
+- "From Golden Fiber to Green Future": a literature-based conceptual framework (JNMSF) for jute-based nanotechnology in textile wastewater treatment; not experimentally validated.
+- Proshnopot, animated explainer channel: [YouTube](https://www.youtube.com/@proshnopot), [Facebook](https://www.facebook.com/proshnopot.bd), [Instagram](https://www.instagram.com/proshnopot), [TikTok](https://www.tiktok.com/@porshnopot).
+
+## Profiles & Contact
 - [LinkedIn](https://www.linkedin.com/in/mdsiamhosenbtec)
-- [Facebook](https://www.facebook.com/mdsiamhosenbtec)
 - [GitHub](https://github.com/mdsiamhosenbtec)
+- [Facebook](https://www.facebook.com/mdsiamhosenbtec)
+- Email: mdsiamhosen2022@gmail.com
